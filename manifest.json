@@ -1,0 +1,62 @@
+{
+  "manifest_version": 3,
+  "name": "Drawww: draw on any page and keep scrolling",
+  "short_name": "Drawww",
+  "version": "1.0.0",
+  "description": "Draw on any web page with touch, pen or mouse while you keep scrolling. Drawings stay pinned to the content you drew on.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Drawww: draw on this page (Alt+Shift+D)",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "fonts/*.woff2"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "commands": {
+    "toggle-drawww": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "Open or close the drawing toolbar"
+    }
+  }
+}
