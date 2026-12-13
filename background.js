@@ -1,4 +1,4 @@
-// Drawww background service worker.
+// Draww background service worker.
 // Toggles the drawing toolbar in the active tab. If the content script is not
 // there yet (tab was open before the extension was installed), inject it first.
 
@@ -12,7 +12,7 @@ async function toggle(tab) {
       await chrome.tabs.sendMessage(tab.id, { type: 'drawww:toggle' });
     } catch (err) {
       // Restricted pages (chrome://, the Web Store, the PDF viewer...) cannot be scripted.
-      console.warn('Drawww cannot run on this page:', err && err.message);
+      console.warn('Draww cannot run on this page:', err && err.message);
     }
   }
 }

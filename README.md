@@ -1,4 +1,4 @@
-# Drawww
+# Draww
 
 A Chrome extension for drawing on any web page with a touchscreen, stylus or mouse, while you **keep scrolling**. Each drawing stays pinned to the content you drew it on.
 
@@ -6,7 +6,7 @@ A Chrome extension for drawing on any web page with a touchscreen, stylus or mou
 
 1. Open `chrome://extensions` and turn on **Developer mode**.
 2. Click **Load unpacked** and pick this folder.
-3. Pin Drawww, then click its icon (or press **Alt+Shift+D**) on any page.
+3. Pin Draww, then click its icon (or press **Alt+Shift+D**) on any page.
 
 ## Scrolling while drawing
 
@@ -24,15 +24,16 @@ Drawings are saved per page (URL) and come back when you revisit it, even with t
 
 ## Toolbar and keys
 
-- **Drawing / Browsing**: switch between drawing and using the page normally (**Esc** goes to browsing)
+- **Draw / Browse**: switch between drawing and using the page normally (**Esc** switches to Browse)
 - Pen **P**, highlighter **H**, eraser **E** (a pen's eraser end works too)
 - Undo **Ctrl+Z**, redo **Ctrl+Shift+Z** / **Ctrl+Y**
-- Eye button: hide or show drawings. **Clear page**: tap twice
-- Drag the dotted grip to move the toolbar
+- Eye button: hide or show drawings. Trash button: clear the page (Undo brings it back)
+- Hand / pen button: choose whether one finger draws or scrolls
+- Drag the **Draww** label to move the toolbar
 
 ## Fonts
 
-The UI uses Lalezar (wordmark), Reem Kufi (labels) and Tajawal, bundled under `fonts/` and licensed under the SIL Open Font License (see `fonts/licenses/`).
+The UI uses Onest, bundled under `fonts/` and licensed under the SIL Open Font License (`fonts/Onest-OFL.txt`).
 
 ## Limits
 
